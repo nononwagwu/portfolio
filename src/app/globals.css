@@ -1117,33 +1117,6 @@
     --particle-rule: color-mix(in srgb, var(--particle-accent) 46%, transparent);
   }
 
-  .scroll-milestone-and-note {
-    max-width: 32rem;
-  }
-
-  .portfolio-margin-note {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    column-gap: 0.65rem;
-    margin-top: 0.7rem;
-    margin-left: 0.65rem;
-    padding-left: 0.7rem;
-    border-left: 1px solid var(--particle-accent);
-    font-size: 0.78rem;
-    line-height: 1.4;
-  }
-
-  .portfolio-note-title {
-    font-weight: 600;
-    color: var(--particle-accent);
-  }
-
-  .portfolio-note-pending {
-    font-style: italic;
-    color: #e1d7ed;
-  }
-
   .scroll-progress-label,
   .scroll-milestone-place {
     font-family: var(--font-sans), sans-serif;
@@ -1158,17 +1131,6 @@
   .scroll-milestone-link {
     text-decoration: underline;
     text-underline-offset: 0.2em;
-  }
-}
-
-@media (min-width: 820px) {
-  .scroll-journey-stage .portfolio-margin-note {
-    position: absolute;
-    margin-top: 0.9rem;
-  }
-
-  .scroll-milestone-and-note {
-    position: relative;
   }
 }
 

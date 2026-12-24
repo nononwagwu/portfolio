@@ -29,11 +29,6 @@ const steps = researchLocations.map((stop, index) => {
 });
 const exitStart = 1.16 + (steps.length - 1) + 0.55;
 const scrollUnits = exitStart + 0.65;
-const notePrompts: Record<string, string> = {
-  buffalo: "What surprised me",
-  providence: "What went wrong",
-  houston: "What I learned",
-};
 const staticQuery = "(prefers-reduced-motion: reduce), (max-height: 510px)";
 
 function subscribeToStatic(callback: () => void) {
@@ -60,33 +55,23 @@ type Scene = { phase: "opening" | "transition" | "stop" | "exit"; index: number 
 const openingScene: Scene = { phase: "opening", index: 0 };
 
 function Milestone({ stop }: { stop: ResearchLocation }) {
-  const note = notePrompts[stop.id];
-
   return (
-    <div className="scroll-milestone-and-note">
-      <article className="scroll-milestone">
-        <p className="scroll-milestone-place" style={{ color: journeyCategories[stop.category].color }}>
-          <MapPin size={15} aria-hidden /> {stop.city} <span aria-hidden="true">·</span> {stop.dates}
-        </p>
-        <h2 className="display-type">{stop.chapter}</h2>
-        <p className="scroll-milestone-name">
-          {stop.logo && <Image src={stop.logo} alt="" width={22} height={22} />}
-          {stop.name}
-        </p>
-        <p className="scroll-milestone-summary">{stop.summary}</p>
-        {stop.link && (
-          <Link href={stop.link.href} className="scroll-milestone-link">
-            {stop.link.label}
-          </Link>
-        )}
-      </article>
-      {note && (
-        <aside className="portfolio-margin-note" aria-label={`Margin note: ${note}`}>
-          <span className="portfolio-note-title">{note}</span>
-          <span className="portfolio-note-pending">[Add your note here]</span>
-        </aside>
+    <article className="scroll-milestone">
+      <p className="scroll-milestone-place" style={{ color: journeyCategories[stop.category].color }}>
+        <MapPin size={15} aria-hidden /> {stop.city} <span aria-hidden="true">·</span> {stop.dates}
+      </p>
+      <h2 className="display-type">{stop.chapter}</h2>
+      <p className="scroll-milestone-name">
+        {stop.logo && <Image src={stop.logo} alt="" width={22} height={22} />}
+        {stop.name}
+      </p>
+      <p className="scroll-milestone-summary">{stop.summary}</p>
+      {stop.link && (
+        <Link href={stop.link.href} className="scroll-milestone-link">
+          {stop.link.label}
+        </Link>
       )}
-    </div>
+    </article>
   );
 }
 

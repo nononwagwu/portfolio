@@ -1,59 +1,56 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { ProjectCard } from "@/components/project-card";
 import { DATA } from "@/data/resume";
+import { ArrowUpRight, Box, Layers3, MessagesSquare } from "lucide-react";
+import Link from "next/link";
 
-const BLUR_FADE_DELAY = 0.04;
+const upcomingProjects = [
+  { title: "ConfReady", icon: MessagesSquare, href: "/research/confready" },
+  { title: "Prep 2 Go", icon: Layers3, href: null },
+  { title: "InferCore", icon: Box, href: null },
+];
 
 export default function ProjectsSection() {
-    return (
-        <section id="projects">
-            <div className="flex min-h-0 flex-col gap-y-8">
-                <div className="flex flex-col gap-y-4 items-center justify-center">
-                    <div className="flex items-center w-full">
-                        <div
-                            className="flex-1 h-px bg-linear-to-r from-transparent from-5% via-border via-95% to-transparent"
-
-                        />
-                        <div className="border bg-primary z-10 rounded-xl px-4 py-1">
-                            <span className="text-background text-sm font-medium">My Projects</span>
-                        </div>
-                        <div
-                            className="flex-1 h-px bg-linear-to-l from-transparent from-5% via-border via-95% to-transparent"
-
-                        />
-                    </div>
-                    <div className="flex flex-col gap-y-3 items-center justify-center">
-                        <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Check out my latest work</h2>
-                        <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center">
-                            I&apos;ve worked on a variety of projects, from simple
-                            websites to complex web applications. Here are a few of my
-                            favorites.
-                        </p>
-                    </div>
+  return (
+    <section id="projects" className="home-chapter">
+      <h2 className="display-type mb-6 text-3xl sm:text-4xl">Things I’ve built</h2>
+      <div className="grid gap-x-8 gap-y-7 sm:grid-cols-2 lg:gap-x-11">
+        {DATA.projects.map((project) => (
+          <ProjectCard
+            key={project.title}
+            href={project.href}
+            title={project.title}
+            description={project.description}
+            dates={project.dates}
+            tags={project.technologies}
+            image={project.image}
+            video={project.video}
+            links={project.links}
+          />
+        ))}
+      </div>
+      <section aria-labelledby="upcoming-projects-title" className="upcoming-projects">
+        <h3 id="upcoming-projects-title" className="display-type text-2xl">Upcoming projects</h3>
+        <ul className="upcoming-grid">
+          {upcomingProjects.map(({ title, icon: Icon, href }) => (
+            <li key={title}>
+              <article className="upcoming-card">
+                <div className="upcoming-card-header">
+                  <span className="upcoming-card-icon"><Icon size={19} aria-hidden /></span>
+                  <span className="upcoming-card-status">In progress</span>
                 </div>
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 max-w-[800px] mx-auto auto-rows-fr">
-                    {DATA.projects.map((project, id) => (
-                        <BlurFade
-                            key={project.title}
-                            delay={BLUR_FADE_DELAY * 12 + id * 0.05}
-                            className="h-full"
-                        >
-                            <ProjectCard
-                                href={project.href}
-                                key={project.title}
-                                title={project.title}
-                                description={project.description}
-                                dates={project.dates}
-                                tags={project.technologies}
-                                image={project.image}
-                                video={project.video}
-                                links={project.links}
-                            />
-                        </BlurFade>
-                    ))}
+                <div>
+                  <h4 className="display-type text-3xl leading-none">{title}</h4>
+                  {href && (
+                    <Link href={href} className="upcoming-card-link mt-2.5">
+                      Read the case study <ArrowUpRight size={14} aria-hidden />
+                    </Link>
+                  )}
                 </div>
-            </div>
-        </section>
-    );
+              </article>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </section>
+  );
 }
-

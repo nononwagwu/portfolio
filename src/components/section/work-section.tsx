@@ -8,15 +8,15 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { DATA } from "@/data/resume";
-import { ChevronDown, ChevronRight } from "lucide-react";
-import { cn } from "@/lib/utils";
+import Link from "next/link";
+import { ChevronDown } from "lucide-react";
 
 function LogoImage({ src, alt }: { src: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
 
   if (!src || imageError) {
     return (
-      <div className="size-8 md:size-10 p-1 border rounded-full shadow ring-2 ring-border bg-muted flex-none" />
+      <div className="size-8 md:size-10 p-1 border rounded-xl bg-muted flex-none" />
     );
   }
 
@@ -24,7 +24,7 @@ function LogoImage({ src, alt }: { src: string; alt: string }) {
     <img
       src={src}
       alt={alt}
-      className="size-8 md:size-10 p-1 border rounded-full shadow ring-2 ring-border overflow-hidden object-contain flex-none"
+      className="size-8 md:size-10 p-1 border rounded-xl overflow-hidden object-contain flex-none"
       onError={() => setImageError(true)}
     />
   );
@@ -32,52 +32,38 @@ function LogoImage({ src, alt }: { src: string; alt: string }) {
 
 export default function WorkSection() {
   return (
-    <Accordion type="single" collapsible className="w-full grid gap-6">
+    <Accordion type="single" collapsible className="w-full border-t border-border">
       {DATA.work.map((work) => (
         <AccordionItem
           key={work.company}
           value={work.company}
-          className="w-full border-b-0 grid gap-2"
+          className="w-full last:border-b"
         >
-          <AccordionTrigger className="hover:no-underline p-0 cursor-pointer transition-colors rounded-none group [&>svg]:hidden">
-            <div className="flex items-center gap-x-3 justify-between w-full text-left">
-              <div className="flex items-center gap-x-3 flex-1 min-w-0">
-                <LogoImage src={work.logoUrl} alt={work.company} />
+          <AccordionTrigger className="group w-full cursor-pointer gap-1 rounded-sm px-0 py-4 hover:no-underline sm:gap-3 sm:py-5 [&>svg]:hidden">
+            <div className="flex w-full items-start gap-2 text-left sm:gap-3">
+              <div className="flex flex-1 items-start gap-x-3 min-w-0">
+                <LogoImage src={work.logoUrl} alt="" />
                 <div className="flex-1 min-w-0 gap-0.5 flex flex-col">
-                  <div className="font-semibold leading-none flex items-center gap-2">
-                    {work.company}
-                    <span className="relative inline-flex items-center w-3.5 h-3.5">
-                      <ChevronRight
-                        className={cn(
-                          "absolute h-3.5 w-3.5 shrink-0 text-muted-foreground stroke-2 transition-all duration-300 ease-out",
-                          "translate-x-0 opacity-0",
-                          "group-hover:translate-x-1 group-hover:opacity-100",
-                          "group-data-[state=open]:opacity-0 group-data-[state=open]:translate-x-0"
-                        )}
-                      />
-                      <ChevronDown
-                        className={cn(
-                          "absolute h-3.5 w-3.5 shrink-0 text-muted-foreground stroke-2 transition-all duration-200",
-                          "opacity-0 rotate-0",
-                          "group-data-[state=open]:opacity-100 group-data-[state=open]:rotate-180"
-                        )}
-                      />
-                    </span>
-                  </div>
+                  <div className="font-semibold leading-tight">{work.company}</div>
                   <div className="font-sans text-sm text-muted-foreground">
                     {work.title}
                   </div>
+                  <div className="mt-1 text-xs text-muted-foreground">{work.location} · {work.start}–{work.end}</div>
+                  <div className="mt-1.5">
+                    <span className={`experience-label ${work.company === "AI4ALL" ? "engineering-accent" : "research-accent"}`}>
+                      {work.company === "AI4ALL" ? "Applied ML & engineering" : "Research"}
+                    </span>
+                  </div>
                 </div>
               </div>
-              <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
-                <span>
-                  {work.start} - {work.end ?? "Present"}
-                </span>
-              </div>
+              <ChevronDown className="mt-1 size-4 shrink-0 text-primary transition-transform group-data-[state=open]:rotate-180 motion-reduce:transition-none" aria-hidden />
             </div>
           </AccordionTrigger>
-          <AccordionContent className="p-0 ml-13 text-xs sm:text-sm text-muted-foreground">
-            {work.description}
+          <AccordionContent className="pb-4 pl-11 text-sm leading-relaxed text-muted-foreground sm:pl-13">
+            <p>{work.description}</p>
+            <Link href={work.researchHref} className="experience-link mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+              Read the case study
+            </Link>
           </AccordionContent>
         </AccordionItem>
       ))}

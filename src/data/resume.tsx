@@ -76,6 +76,7 @@ export const DATA = {
   work: [
     {
       company: "Jefferson Lab",
+      researchHref: "/research/jefferson-lab",
       href: "https://www.jlab.org/",
       badges: [],
       location: "Newport News, VA",
@@ -88,6 +89,7 @@ export const DATA = {
     },
     {
       company: "AI4ALL",
+      researchHref: "/research/stocklens",
       href: "https://ai-4-all.org/",
       badges: [],
       location: "Remote",
@@ -99,16 +101,17 @@ export const DATA = {
         "Developed StockLens, a machine learning-powered financial analysis project using 20,000+ company-year observations and 200+ financial indicators. Built preprocessing pipelines, benchmarked regression models with 5-fold cross-validation, and developed interactive Streamlit dashboards to communicate model predictions and performance.",
     },
     {
-      company: "Brown University & Google Research",
-      href: "https://www.brown.edu/",
+      company: "Google Research",
+      researchHref: "/research/brown-university",
+      href: "https://research.google/",
       badges: [],
-      location: "Remote",
-      title: "Machine Learning Research Assistant – Cardiovascular Risk Modeling",
-      logoUrl: "/brown.png",
+      location: "Providence, RI (remote)",
+      title: "Research Intern",
+      logoUrl: "/google-research.png",
       start: "Jan. 2026",
       end: "Apr. 2026",
       description:
-        "Built and evaluated end-to-end machine learning pipelines for Logistic Regression, SVM, Random Forest, and XGBoost on a 3,000-patient cardiovascular dataset. Applied preprocessing, hyperparameter optimization, and model evaluation using ROC-AUC, precision, recall, and F1-score.",
+        "In research with Brown University, built and evaluated end-to-end machine learning pipelines for Logistic Regression, SVM, Random Forest, and XGBoost on a cardiovascular dataset. Applied preprocessing, hyperparameter optimization, and model evaluation using ROC-AUC, precision, recall, and F1-score.",
     },
   ],
 
@@ -191,7 +194,7 @@ export const DATA = {
       dates: "2026",
       active: true,
       description:
-        "A machine learning project exploring cardiovascular risk prediction using a 3,000-patient dataset. Built and evaluated classification pipelines using Logistic Regression, SVM, Random Forest, and XGBoost with hyperparameter optimization and comprehensive model evaluation.",
+        "A machine learning project exploring cardiovascular risk prediction using clinical data. Built and evaluated classification pipelines using Logistic Regression, SVM, Random Forest, and XGBoost with hyperparameter optimization and comprehensive model evaluation.",
       technologies: [
         "Python",
         "pandas",

@@ -1,12 +1,11 @@
 import { ProjectCard } from "@/components/project-card";
 import { DATA } from "@/data/resume";
-import { ArrowUpRight, Box, Layers3, MessagesSquare } from "lucide-react";
+import { ArrowUpRight, Box, MessagesSquare } from "lucide-react";
 import Link from "next/link";
 
 const upcomingProjects = [
-  { title: "ConfReady", icon: MessagesSquare, href: "/research/confready" },
-  { title: "Prep 2 Go", icon: Layers3, href: null },
-  { title: "InferCore", icon: Box, href: null },
+  { title: "ConfReady", icon: MessagesSquare, href: "/research/confready", status: "Concept" },
+  { title: "DoorCheck", icon: Box, href: "https://github.com/nononwagwu/DoorCheck", status: "In development" },
 ];
 
 export default function ProjectsSection() {
@@ -31,12 +30,12 @@ export default function ProjectsSection() {
       <section aria-labelledby="upcoming-projects-title" className="upcoming-projects">
         <h3 id="upcoming-projects-title" className="display-type text-2xl">Upcoming projects</h3>
         <ul className="upcoming-grid">
-          {upcomingProjects.map(({ title, icon: Icon, href }) => (
+          {upcomingProjects.map(({ title, icon: Icon, href, status }) => (
             <li key={title}>
               <article className="upcoming-card">
                 <div className="upcoming-card-header">
                   <span className="upcoming-card-icon"><Icon size={19} aria-hidden /></span>
-                  <span className="upcoming-card-status">In progress</span>
+                  <span className="upcoming-card-status">{status}</span>
                 </div>
                 <div>
                   <h4 className="display-type text-3xl leading-none">{title}</h4>

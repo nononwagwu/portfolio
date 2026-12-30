@@ -14,7 +14,7 @@ export const DATA = {
   description:
     "Computer Science student building machine learning systems, scientific computing tools, and full-stack applications.",
   summary:
-    "I'm a Computer Science student at Canisius University interested in machine learning, software engineering, and scientific computing. My current work includes applying neural networks to particle physics research at Jefferson Lab, building machine learning systems for real-world datasets, and developing full-stack applications.",
+    "I'm a Computer Science student at Canisius University interested in machine learning, software engineering, and scientific computing. My experience includes applying neural networks to particle physics research at Jefferson Lab, building machine learning systems for real-world datasets, and developing full-stack applications.",
 
   avatarUrl: "/me.png",
 
@@ -83,9 +83,9 @@ export const DATA = {
       title: "Machine Learning Research Assistant – Particle Physics",
       logoUrl: "/jlab.png",
       start: "Jun. 2026",
-      end: "Present",
+      end: "2026",
       description:
-        "Implementing the OmniFold machine learning framework for unbinned unfolding of meson production data using Python and ROOT. Building data pipelines that transform detector-level and Monte Carlo simulation data into neural-network-ready datasets for iterative training and reweighting.",
+        "Worked on the OmniFold machine learning framework for unbinned unfolding of meson production data using Python and ROOT. Built data pipelines to transform detector-level and Monte Carlo simulation data into neural-network-ready datasets for iterative training and reweighting.",
     },
     {
       company: "AI4ALL",

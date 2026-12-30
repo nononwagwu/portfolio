@@ -1498,3 +1498,617 @@
     margin-top: 0;
   }
 }
+
+/* Football portfolio — visually scoped so the existing research pages remain intact. */
+.football-nav { background:#091525; color:#f5f2ea; border-bottom:1px solid #223047; }
+.football-nav .nav-link{color:#f5f2ea}.football-nav .nav-link:hover{color:#91b5ff}
+.football-resume-link{background:#2e6df7;color:white!important;border-radius:6px;padding:.5rem .85rem;font-weight:650}
+.football-experience,.football-seasons{--football-ink:#091525;--football-blue:#4d83ff;--football-white:#f5f2ea;background:var(--football-ink);color:var(--football-white);font-family:var(--font-sans),sans-serif;}
+.football-stage{position:relative;isolation:isolate;min-height:680px;height:calc(100svh - 72px);max-height:1040px;overflow:hidden;background:#081421;}
+.football-canvas,.football-stage-vignette,.stadium-fallback{position:absolute;inset:0;}
+.football-stage-vignette{pointer-events:none;z-index:1;background:linear-gradient(180deg,rgba(5,12,23,.65),transparent 27%,transparent 75%,rgba(3,9,18,.83)),radial-gradient(ellipse at center,transparent 36%,rgba(4,10,19,.45) 100%);}
+.stadium-fallback{background:linear-gradient(90deg,rgba(0,0,0,.3),transparent,rgba(0,0,0,.3)),repeating-linear-gradient(0deg,#164b31 0 9%,#19593b 9% 18%);}
+.football-tunnel-heading{position:absolute;z-index:3;top:48%;left:50%;transform:translate(-50%,-50%);width:min(94%,760px);text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.1rem;padding:1.5rem;}
+.football-kicker{font-size:.7rem;font-weight:750;letter-spacing:.17em;color:#a6c2ff;text-transform:uppercase;}
+.football-tunnel-heading h1{font-size:clamp(3.4rem,9vw,8rem);line-height:.91;font-weight:850;letter-spacing:-.07em;text-shadow:0 7px 30px rgba(0,0,0,.7);}
+.football-tagline{font-size:clamp(1rem,2.1vw,1.45rem);color:#edf3fc;text-shadow:0 3px 9px black;}
+.football-cta{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;padding:.83rem 1.2rem;border-radius:8px;background:#2665ee;color:white!important;font-weight:700;cursor:pointer;border:1px solid #82a9ff;box-shadow:0 10px 30px rgba(7,17,64,.35);text-decoration:none!important;white-space:nowrap;}
+.football-cta:hover{background:#427dff}.football-cta:focus-visible,.football-marker:focus-visible,.football-profile-layer button:focus-visible,.football-list-toggle:focus-visible,.football-position-list button:focus-visible,.football-season-tabs button:focus-visible{outline:3px solid #b6d0ff;outline-offset:3px;}
+.football-intro-skip{color:#c7d4ea;font-size:.85rem;text-decoration:underline;text-underline-offset:4px;}
+.football-formation-heading{position:absolute;top:1.8rem;left:50%;transform:translateX(-50%);width:85%;z-index:2;text-align:center;pointer-events:none;text-shadow:0 2px 14px #000;}
+.football-formation-heading h1{font-size:clamp(1.9rem,4vw,3.8rem);font-weight:800;letter-spacing:-.045em;line-height:1.12;margin:.3rem 0;}
+.football-formation-heading>p:last-child{color:#d3dfed;font-size:.88rem;}
+.football-back,.football-list-toggle{position:absolute;top:1.7rem;z-index:4;border:1px solid #486080;background:rgba(9,21,37,.94);padding:.55rem .75rem;border-radius:7px;font-size:.8rem;color:#ecf3ff;cursor:pointer;display:flex;align-items:center;gap:.3rem;}
+.football-back{left:1.5rem}.football-list-toggle{right:1.5rem}.football-list-toggle span{font-weight:800;color:#99bbff}
+.football-markers{position:absolute;inset:0;pointer-events:none;z-index:3;}
+.football-marker{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.27rem;flex-direction:column;pointer-events:auto;cursor:pointer;white-space:nowrap;color:#fff;filter:drop-shadow(0 4px 7px rgba(0,0,0,.65));}
+.football-marker span{width:29px;height:29px;border-radius:50%;border:1px solid #b8d1ff;background:#112b50;display:grid;place-items:center;font-size:.72rem;font-weight:800;box-shadow:0 0 0 4px rgba(77,131,255,.28);}
+.football-marker b{background:rgba(8,19,36,.9);border:1px solid #7198e9;border-radius:4px;padding:.2rem .5rem;font-size:clamp(.62rem,1.15vw,.82rem);}
+.football-marker:hover span{background:#3979f7;box-shadow:0 0 15px #4d83ff}.football-marker:hover b{background:#2d64df;}
+.football-position-list{position:absolute;z-index:6;right:1.5rem;top:4.5rem;background:#0d1c30;border:1px solid #365074;border-radius:10px;padding:.6rem;width:min(340px,90%);display:grid;grid-template-columns:1fr 1fr;gap:.4rem;box-shadow:0 12px 40px #0008;}
+.football-position-list button{display:flex;align-items:center;gap:.35rem;min-height:38px;text-align:left;font-size:.75rem;border:1px solid #2b3d57;padding:.55rem;border-radius:4px;cursor:pointer;}
+.football-position-list button:hover{background:#233d66}.football-position-list span{color:#9dc0ff;font-size:.65rem;}
+.football-stage-footer{position:absolute;z-index:4;bottom:0;left:0;right:0;display:flex;justify-content:space-between;gap:8px;align-items:center;padding:.85rem 1.5rem;border-top:1px solid #3c5680;background:rgba(4,12,23,.8);font-size:.68rem;letter-spacing:.12em;font-weight:700;color:#c5d7f6;}
+.football-stage-footer a{color:#a6c2ff;}
+.football-profile-layer{position:absolute;inset:0;z-index:8;background:radial-gradient(ellipse at center,rgba(8,21,38,.25),rgba(4,11,22,.91) 80%);backdrop-filter:blur(3px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:3.5rem 1.3rem 3.5rem;}
+.football-profile-close{z-index:12;position:absolute;top:1.25rem;right:1.5rem;width:44px;height:44px;border-radius:50%;background:#10233d;border:1px solid #6689c0;color:#fff;display:grid;place-items:center;cursor:pointer;}
+.football-card-deck{position:relative;width:min(100%,930px);height:min(77%,552px);display:flex;align-items:center;justify-content:center;perspective:1100px;transform-style:preserve-3d;touch-action:pan-y;}
+.football-main-card{position:relative;z-index:3;width:min(340px,70vw);max-height:100%;overflow:auto;background:linear-gradient(150deg,#203550,#0a172a 65%);border:2px solid #7da7ff;border-radius:19px;box-shadow:0 16px 50px #000a,0 0 30px rgba(77,131,255,.35),inset 0 0 1px #fff;transform-style:preserve-3d;}
+.football-card-overline{display:flex;justify-content:space-between;gap:.5rem;padding:.65rem .9rem;text-transform:uppercase;letter-spacing:.11em;font-size:.65rem;font-weight:750;color:#d5e4ff;}
+.football-card-visual{position:relative;height:clamp(106px,23vh,190px);background:#142b4a;overflow:hidden;border-radius:8px;margin:0 .7rem;}
+.football-card-art{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.4rem;color:#9abfff;background:radial-gradient(circle at 50% 50%,#233f68,#0b1b2f 75%);}
+.football-art-grid{position:absolute;inset:0;background:linear-gradient(90deg,#547dad23 1px,transparent 1px),linear-gradient(#547dad23 1px,transparent 1px);background-size:19px 19px;mask-image:radial-gradient(ellipse,black,transparent 80%);}
+.football-card-art>span:last-child{z-index:1;font-size:.65rem;letter-spacing:.17em;}
+.football-card-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem}.football-card-body h2{font-size:clamp(1.65rem,3vw,2.45rem);letter-spacing:-.05em;line-height:.98;font-weight:850;}
+.football-card-body p{font-size:.82rem;line-height:1.42;color:#d7e0ef;}.football-card-body .football-card-role{color:#a6c3ff;font-weight:650;}
+.football-status{align-self:flex-start;padding:.15rem .5rem;border:1px solid #88aaff;border-radius:999px;color:#d6e6ff;font-size:.67rem;font-weight:700;}
+.football-card-body .football-card-detail{font-size:.71rem;color:#aab9ce;border-top:1px solid #304561;padding-top:.5rem;}
+.football-card-body .football-cta{padding:.55rem .75rem;margin-top:.1rem;font-size:.83rem;justify-content:space-between;}
+.football-side-card{position:absolute;z-index:1;top:12%;width:250px;max-width:32vw;background:linear-gradient(150deg,#213149,#0b182a);border:1px solid #5277a6;border-radius:16px;padding:.6rem .4rem 1.2rem;color:#dfe9f9;box-shadow:0 14px 45px #000a;opacity:.62;cursor:pointer;}
+.football-side-card.is-left{left:6%;transform:rotateY(25deg) translateZ(-100px) scale(.89);}
+.football-side-card.is-right{right:6%;transform:rotateY(-25deg) translateZ(-100px) scale(.89);}
+.football-side-card:hover{opacity:1}.football-side-card strong{display:block;margin:1rem .2rem .3rem;font-size:1.3rem;}.football-side-card small{font-size:.7rem;color:#9fb3d2;}
+.football-carousel-controls{display:flex;gap:1.2rem;align-items:center;z-index:5;color:#ccdbf5;font-weight:700;font-size:.8rem;letter-spacing:.13em;}
+.football-carousel-controls button{display:grid;place-items:center;width:47px;height:47px;border-radius:50%;background:#101f34;border:1px solid #7099e6;cursor:pointer;}
+.football-carousel-controls button:hover{background:#285ed1;}
+.football-seasons{padding:5rem 0;background:radial-gradient(ellipse at top left,#1d3552 0%,#091525 55%);}
+.football-season-shell{width:min(100% - 3rem,1120px);margin:auto;}
+.football-season-top{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;margin-bottom:2.3rem;}
+.football-season-top h2{font-size:clamp(2rem,4.5vw,3.8rem);font-weight:850;letter-spacing:-.04em;}
+.football-season-year{font-size:clamp(3.3rem,10vw,7.8rem);font-weight:850;letter-spacing:-.075em;line-height:.95;margin-top:.3rem;color:#f5f2ea;}
+.football-season-caption{max-width:350px;padding-bottom:.4rem;}.football-season-caption h3{font-size:1.3rem;font-weight:700;}.football-season-caption p{display:flex;gap:.4rem;align-items:center;color:#a6bad8;font-size:.9rem;margin-top:.5rem;}
+.football-season-tabs{display:flex;position:relative;justify-content:space-between;gap:1rem;margin:2.3rem 0 2.5rem;}.football-season-tabs:before{content:"";position:absolute;left:0;right:0;top:7px;height:1px;background:#567196;}
+.football-season-tabs button{position:relative;display:flex;flex-direction:column;align-items:center;gap:.6rem;font-size:.84rem;font-weight:700;color:#aac1e7;cursor:pointer;}.football-season-tabs button span{width:15px;height:15px;border-radius:50%;border:2px solid #a5bce0;background:#102137;}.football-season-tabs .is-active{color:white}.football-season-tabs .is-active span{background:#4d83ff;border-color:#b7ceff;box-shadow:0 0 14px #4d83ff;}
+.football-highlight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;}.football-highlight{border:1px solid #2b4569;border-radius:12px;overflow:hidden;background:#0f2037;display:flex;flex-direction:column;}
+.football-highlight-art{position:relative;height:145px;background:linear-gradient(135deg,#1a3659,#0b1930);display:grid;place-items:center;padding:1.4rem;color:#82a9ff;}
+.football-highlight>div:last-child{padding:1.05rem;}.football-highlight h3{font-size:1.1rem;font-weight:750;line-height:1.2;margin:.35rem 0;}.football-highlight p:not(.football-kicker){font-size:.82rem;line-height:1.5;color:#c7d3e6;}.football-highlight .football-highlight-location{font-weight:700;margin:.5rem 0;color:#a6c2ff!important;}.football-highlight-link{display:inline-flex;gap:.35rem;align-items:center;color:#a6c2ff!important;font-weight:700;font-size:.83rem;margin-top:.8rem;}
+@media(max-width:720px){.football-stage{height:calc(100svh - 72px);min-height:590px;}.football-formation-heading{top:4.3rem}.football-back,.football-list-toggle{top:1rem}.football-back{left:.75rem}.football-list-toggle{right:.75rem}.football-stage-footer{padding:.7rem .75rem;font-size:.56rem;letter-spacing:.03em}.football-marker b{font-size:.56rem;padding:.12rem .2rem}.football-marker span{width:22px;height:22px;font-size:.61rem}.football-position-list{right:.75rem;top:3.7rem}.football-side-card{top:18%;max-width:30%;}.football-side-card.is-left{left:-4%}.football-side-card.is-right{right:-4%}.football-side-card strong{font-size:.8rem}.football-side-card small{display:none}.football-profile-layer{padding:3.5rem .6rem 3.2rem;}.football-main-card{width:min(300px,72vw)}.football-card-body{padding:.75rem}.football-highlight-grid{grid-template-columns:1fr}.football-season-top{align-items:flex-start;flex-direction:column;gap:1rem}.football-season-shell{width:calc(100% - 2rem)}.football-seasons{padding:3.5rem 0;}.football-tunnel-heading h1{font-size:clamp(3.1rem,11vw,5.4rem)}}
+@media(prefers-reduced-motion:reduce){.football-experience *,.football-seasons *{scroll-behavior:auto!important;}}
+.football-nav .site-shell{max-width:none;padding-left:clamp(1rem,4vw,4rem);padding-right:clamp(1rem,4vw,4rem)}
+.football-nav .site-shell>a>span:first-child{background:#2e6df7;color:#fff}
+.football-formation-heading{top:1.5rem}
+.football-nav .nav-link{color:#edf3ff}
+
+/* Second pass: one continuous dark experience, scroll-linked camera, image-free card decks. */
+.football-home{background:#091525;color:#f5f2ea;}
+.football-nav .site-shell{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;}
+.football-nav .site-shell>nav{justify-self:center;gap:clamp(1rem,3.2vw,3rem)}
+.football-nav .football-resume-link{border:1px solid #446ca9;background:#132b4c}
+.football-experience{position:relative;--football-header:72px;height:calc(100svh + 92vh);min-height:1320px;}
+.football-experience .football-stage{position:sticky;top:var(--football-header);height:calc(100svh - var(--football-header));min-height:550px;max-height:none;}
+.football-lineup-anchor{position:absolute;top:calc(100% - (100svh - var(--football-header)) - 10vh);scroll-margin-top:var(--football-header);left:0;width:1px;height:1px;pointer-events:none;}
+.football-scroll-cue{font-size:.64rem;letter-spacing:.18em;color:#b0c8f5;display:flex;align-items:center;gap:.4rem;}
+.football-tunnel-heading h1{font-size:clamp(3.2rem,8.2vw,7rem)}
+.football-intro-skip{font-size:.73rem}
+.football-main-card{position:relative;min-height:345px;overflow:hidden;background:linear-gradient(145deg,#24416a 0%,#111e33 45%,#080f1c 100%);display:flex;flex-direction:column;}
+.football-card-watermark{position:absolute;pointer-events:none;right:-13px;top:2rem;font-size:clamp(8rem,20vw,13rem);line-height:1;font-weight:900;letter-spacing:-.1em;color:#a3c4ff10;z-index:0}
+.football-card-overline,.football-card-body{z-index:1;position:relative}
+.football-card-overline{padding:1rem 1.2rem;border-bottom:1px solid #5271a25e}
+.football-card-body{padding:1.7rem 1.2rem 1.2rem;gap:.8rem}
+.football-card-body h2{font-size:clamp(2.25rem,4vw,3rem);font-weight:850;margin:.3rem 0}
+.football-card-body p{font-size:.91rem;line-height:1.55}.football-card-body .football-card-detail{font-size:.8rem}
+.football-side-card{top:24%;height:230px;padding:1.1rem;overflow:hidden;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;gap:.35rem;}
+.football-side-card .football-jersey-number{position:absolute;top:.6rem;right:.8rem;font-size:5rem;line-height:1;font-weight:850;letter-spacing:-.08em;color:#9ec4ff30}
+.football-side-card strong{font-size:1.55rem;margin:0;line-height:1.1}.football-side-card small{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;}
+.football-card-deck{height:min(78%,470px)}
+.football-seasons{background:linear-gradient(180deg,#091525,#101e34 45%,#091525);padding:5rem 0 4rem;border-top:1px solid #243b61;scroll-margin-top:72px}
+.football-season-top{align-items:flex-end;gap:1rem;margin-bottom:1.5rem}
+.football-season-top h2{font-size:clamp(2.6rem,5vw,4.2rem);line-height:1;}
+.football-season-instruction{color:#b9c9e3;max-width:235px;font-size:.95rem}
+.season-deck{position:relative;min-height:375px;display:flex;align-items:center;justify-content:center;perspective:1100px;transform-style:preserve-3d;touch-action:pan-y;overflow:hidden;padding:1.1rem 0;}
+.season-flashcard{position:relative;z-index:2;width:min(620px,71%);min-height:350px;padding:2rem 2.2rem;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(140deg,#20395e,#142238 52%,#0c1828);border:1px solid #6d95dd;border-radius:15px;overflow:hidden;box-shadow:0 18px 50px #0007;}
+.season-watermark{position:absolute;right:-.5rem;bottom:-2.5rem;font-size:clamp(7rem,14vw,12rem);letter-spacing:-.1em;font-weight:900;opacity:.055;line-height:1;pointer-events:none;}
+.season-card-meta{display:flex;justify-content:space-between;gap:.5rem;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#a6c2ff;border-bottom:1px solid #5271a25a;padding-bottom:.7rem;margin-bottom:.8rem;}
+.season-card-year{font-size:clamp(2rem,4.5vw,3.6rem);font-weight:850;letter-spacing:-.055em;color:#90b5ff;line-height:1.06}
+.season-flashcard h3{font-size:clamp(1.5rem,3vw,2.6rem);line-height:1.05;letter-spacing:-.045em;font-weight:800;margin:.7rem 0;}
+.season-card-location{display:flex;align-items:center;gap:.35rem;color:#b8c9e7;font-size:.88rem;}
+.season-card-summary{color:#dce5f3;line-height:1.55;margin:.9rem 0;max-width:490px;}
+.season-side-card{position:absolute;top:16%;height:250px;width:250px;max-width:30%;border-radius:12px;border:1px solid #405c85;background:#14263f;opacity:.6;display:flex;flex-direction:column;text-align:left;justify-content:flex-end;padding:1.1rem;overflow:hidden;cursor:pointer;}
+.season-side-card:hover{opacity:.9}.season-side-card span{font-size:2.5rem;line-height:1.1;letter-spacing:-.08em;font-weight:800;color:#a5c2ff}.season-side-card small{text-transform:uppercase;font-size:.64rem;letter-spacing:.12em;color:#91aacc;margin:.5rem 0;}
+.season-side-card strong{font-size:1.35rem;line-height:1.2}.season-left{left:0;transform:rotateY(23deg) translateZ(-105px)}.season-right{right:0;transform:rotateY(-23deg) translateZ(-105px)}
+.season-controls{justify-content:center;margin-top:1rem}
+.football-index{padding:4.5rem 0 3rem;background:#091525;color:#f5f2ea;border-top:1px solid #283e60;}
+.football-index-heading h2{font-weight:850;letter-spacing:-.055em;font-size:clamp(2.4rem,5.5vw,5rem);line-height:1;margin:.7rem 0;}
+.football-index-heading>p:last-child{color:#b8c8e3;max-width:580px;font-size:1.05rem;margin:1rem 0 2.3rem;}
+.football-index-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;}
+.football-index-grid article{border:1px solid #2f4467;background:#102039;padding:1.2rem;border-radius:10px;scroll-margin-top:100px;}
+.football-index-grid h3{font-size:1.3rem;font-weight:800;margin:.5rem 0 1.2rem;letter-spacing:-.025em;}
+.football-index-grid ul{display:flex;flex-direction:column;gap:.6rem;}
+.football-index-grid li{display:flex;justify-content:space-between;align-items:center;gap:.8rem;color:#dae5f6;font-size:.83rem;padding-bottom:.6rem;border-bottom:1px solid #304564;}
+.football-index-grid li:last-child{border:0;padding-bottom:0}
+.football-index-grid li>span{min-width:0;}
+.football-index-grid small{color:#9bbcff;font-size:.64rem;display:block;margin-top:.15rem;}
+.football-index-grid a{color:#99baff;display:grid;place-items:center;width:30px;height:30px;border:1px solid #365682;border-radius:5px;flex-shrink:0;}
+.football-index-grid a:hover{background:#2b5fc4;color:white;}
+.football-index-grid p:not(.football-kicker){color:#c6d4e9;line-height:1.6;font-size:.84rem;margin:.5rem 0 .8rem;}
+.football-index-grid h4{font-size:.9rem;font-weight:750;margin-top:1.2rem;}
+.football-index-grid .football-skill-list{color:#aac1e5!important;font-size:.76rem!important;line-height:1.5!important;}
+.football-index-contact{border-top:1px solid #30476b;margin-top:2.5rem;padding-top:2rem;display:flex;justify-content:space-between;align-items:center;gap:1.4rem;}
+.football-index-contact h3{font-size:clamp(1.5rem,4vw,2.6rem);font-weight:800;letter-spacing:-.035em;}
+.football-index-contact>div:last-child{display:flex;flex-wrap:wrap;gap:.85rem;color:#b3d0ff;font-size:.84rem;}
+body:has(.football-home)>footer{background:#091525!important;color:#a5b9d9;border-color:#2c4264;}
+body:has(.football-home)>footer span{color:#a5b9d9!important;}body:has(.football-home)>footer a{color:#bacde9!important;}
+@media(max-width:720px){
+ .football-nav .site-shell{grid-template-columns:auto 1fr;gap:.5rem;padding-inline:.8rem;}.football-nav .site-shell>nav{justify-self:end;gap:.7rem;font-size:.78rem;}.football-nav .football-resume-link{padding:.4rem .45rem;}
+ .football-experience{height:calc(100svh + 72vh);min-height:1110px}.football-experience .football-stage{min-height:550px}.football-formation-heading{top:4.1rem}
+ .football-side-card{top:29%;height:160px;padding:.6rem}.football-side-card .football-jersey-number{font-size:3.6rem}.football-side-card strong{font-size:.95rem}
+ .football-main-card{width:min(320px,78vw);min-height:310px}.football-card-body{padding:1.2rem .9rem;gap:.55rem}.football-card-body h2{font-size:2rem}
+ .football-season-top{align-items:flex-start;flex-direction:column}.football-season-instruction{max-width:100%}.season-deck{min-height:355px}
+ .season-flashcard{width:85%;min-height:325px;padding:1.15rem}.season-side-card{height:210px;max-width:24%;padding:.5rem}.season-side-card strong{font-size:.9rem}.season-side-card span{font-size:1.45rem}.season-side-card small{display:none}
+ .football-index-grid{grid-template-columns:1fr}.football-index-contact{align-items:flex-start;flex-direction:column}.football-index{padding-top:3rem}
+}
+@media(prefers-reduced-motion:reduce){.football-experience{height:calc(100svh + 25vh);min-height:calc(100svh + 180px)}}
+.football-tunnel-heading{transform:none;translate:-50% -50%;}
+.football-scroll-cue{margin-top:.15rem}
+.football-carousel-controls button:disabled{opacity:.3;cursor:default;}
+.football-home .football-seasons{scroll-margin-top:72px}
+@media(max-width:720px){.football-tunnel-heading{top:46%}.football-tunnel-heading h1{font-size:clamp(3rem,11vw,5rem)}}
+.football-tunnel-heading{inset:0;top:0;left:0;width:100%;height:100%;max-width:none;justify-content:center;transform:none;translate:none;}
+@media(max-width:720px){.football-tunnel-heading{top:0;left:0;}}
+
+/* Matchday editorial system: grass, ink, ivory, brushed concrete, restrained blue. */
+.football-home{--match-ink:#172b32;--match-navy:#13242b;--match-green:#304b3e;--match-accent:#c8b990;--match-paper:#f3f0e6;--match-muted:#9ca9a1;background:#13242b;color:#f3f0e6;}
+.football-nav{background:#172b32;color:#f3f0e6;border-bottom:1px solid #ffffff18}
+.football-nav .site-shell>a>span:first-child{background:#d6c8a6;color:#253a36;border-radius:3px;font-weight:850;}
+.football-nav .football-resume-link{background:transparent;color:#f3f0e6!important;border:1px solid #d4c4a080;border-radius:2px}
+.football-nav .nav-link:hover{color:#dcc9a1}
+.football-experience{background:#1f332f}
+.football-stage-vignette{background:linear-gradient(180deg,rgba(16,32,30,.57),transparent 27%,transparent 75%,rgba(15,29,27,.84)),radial-gradient(ellipse at center,transparent 32%,rgba(18,29,26,.28) 100%)}
+.football-kicker{color:#d0c1a0;font-weight:700;letter-spacing:.16em}
+.football-tunnel-heading h1{font-size:clamp(3.2rem,7.4vw,6.6rem);font-weight:850;letter-spacing:-.07em;text-shadow:0 4px 30px #0c1412b0}
+.football-tagline{text-shadow:0 2px 7px #182723;font-size:clamp(.95rem,1.8vw,1.2rem)}
+.football-cta,.football-cta:hover{background:#e5dbc0;color:#233b35!important;border:1px solid #e5dbc0;border-radius:3px;box-shadow:0 3px 16px #142c2038}
+.football-cta:hover{background:#f2e8ce}
+.football-scroll-cue,.football-intro-skip{color:#f2edda}
+.football-formation-heading h1{color:#fdf8e9;text-shadow:0 2px 18px #18382d;letter-spacing:-.055em}
+.football-formation-heading .football-kicker,.football-formation-heading>p:last-child{color:#f6f1df;text-shadow:0 2px 8px #152a21}
+.football-back,.football-list-toggle{background:#253e36e8;border:1px solid #b0bb9f;border-radius:3px;color:#f4efe3}
+.football-list-toggle span{color:#e8d9b5}
+.football-marker span{background:#f2eee1;color:#203e32;border:1px solid #364d38;box-shadow:0 2px 7px #183c3260}
+.football-marker b{background:#243f36f5;border:1px solid #eee4bf70;border-radius:3px;color:#fcf9ec}
+.football-marker:hover span,.football-marker:hover b{background:#dcc99c;color:#203a30;box-shadow:none}
+.football-position-list{background:#213a32;border-color:#7e9179;border-radius:4px}
+.football-position-list button{border-color:#52675a}.football-position-list button:hover{background:#3b5f4b}.football-position-list span{color:#e4d5ae}
+.football-stage-footer{background:#172b30eF;border-top-color:#ffffff25;color:#e0ded0;letter-spacing:.14em;}.football-stage-footer a{color:#e8d8b2}
+.football-profile-layer{background:radial-gradient(ellipse at center,#1d393347,#172822ed 84%);backdrop-filter:blur(3px)}
+.football-profile-close,.football-carousel-controls button{background:#2a453b;border:1px solid #9baf92;color:#f5f0de}
+.football-carousel-controls button:hover{background:#42634e}
+.football-main-card,.season-flashcard{border:1px solid #beb196;border-radius:8px;background:#f1eee3;color:#233a32;box-shadow:0 14px 38px #12291a70,inset 0 0 0 5px #e5e0cf}
+.football-card-overline{color:#4e6453;border-bottom:1px solid #cbc6b3}
+.football-card-watermark{color:#364e3712}
+.football-card-body p,.football-card-body .football-card-role{color:#465b4d}
+.football-card-body .football-card-detail{color:#546557;border-color:#d2cebb}
+.football-status{color:#35553d;border-color:#798a6c;background:#dee3ce}
+.football-card-body .football-cta{background:#2e4d3d;color:#f8f4e6!important;border-color:#2e4d3d}
+.football-side-card,.season-side-card{background:#344d40;border-color:#87937c;border-radius:6px;color:#f5f0e2;box-shadow:0 10px 22px #122a2250}
+.football-side-card small,.season-side-card small{color:#d9d2bd}
+.football-side-card .football-jersey-number{color:#f6efd421}
+.football-seasons{background:#172b32;border-top:0;padding:5.5rem 0 4.7rem;}
+.football-seasons .football-season-shell{position:relative}
+.football-seasons .football-season-top{border-bottom:1px solid #ffffff29;padding-bottom:1.25rem}
+.football-season-top h2,.football-index-heading h2{letter-spacing:-.055em}
+.football-season-instruction{color:#c4cec4}
+.football-season-tabs:before{background:#71877a}
+.football-season-tabs button{color:#c1cbbf}.football-season-tabs button span{background:#263f39;border-color:#a2ae9c}
+.football-season-tabs .is-active{color:#f5eddb}.football-season-tabs .is-active span{background:#d0c19c;border-color:#f3e5c1;box-shadow:none}
+.season-card-meta{color:#526b59;border-bottom-color:#d0c9b7}
+.season-card-year{color:#7e8b65}
+.season-card-location,.season-card-summary{color:#46594a}
+.season-watermark{color:#42533f;opacity:.055}
+.season-flashcard .football-highlight-link{color:#385c46!important}
+.season-side-card span{color:#e1d2a9}
+.football-carousel-controls{color:#ded7c4}
+.football-index{background:#172b32;border-top:1px solid #ffffff17;color:#f3f0e6;padding-top:4.7rem;padding-bottom:0}
+.football-index-heading>p:last-child{color:#bac8bd}
+.football-index-grid{gap:0;border-top:1px solid #ffffff2b;border-bottom:1px solid #ffffff2b}
+.football-index-grid article{border:none;border-right:1px solid #ffffff20;border-radius:0;background:transparent;padding:1.5rem}
+.football-index-grid article:first-child{padding-left:0}.football-index-grid article:last-child{border-right:0}
+.football-index-grid li{border-color:#ffffff20;color:#e5e6dc}.football-index-grid p:not(.football-kicker){color:#c6d2c6}
+.football-index-grid .football-skill-list{color:#c6d2c6!important}
+.football-index-grid a{color:#d9c79a;border:1px solid #81917b80;border-radius:2px}.football-index-grid a:hover{background:#e0d3ad;color:#213c2f}.football-index-grid small{color:#dcca9f}
+.personal-player-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,420px);gap:clamp(2rem,8vw,7rem);align-items:center;padding:5rem 0 6rem;scroll-margin-top:80px}
+.personal-player-copy h2{font-weight:850;letter-spacing:-.065em;line-height:.99;font-size:clamp(2.8rem,5.5vw,5.2rem);margin:.8rem 0 1.2rem}
+.personal-player-copy>p:not(.football-kicker){font-size:1.08rem;color:#c6d2c6;line-height:1.65;max-width:475px}
+.personal-player-copy .personal-card-hint{margin-top:1.15rem;color:#dfd2b0!important;font-size:.87rem!important;font-weight:650}
+.personal-card-scene{perspective:1400px;max-width:365px;width:100%;margin:auto}
+.personal-card-object{position:relative;min-height:480px;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.72,.2,1);transform:rotateY(-8deg) rotateX(3deg)}
+.personal-card-object.is-flipped{transform:rotateY(180deg)}
+.personal-card-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;padding:1.2rem;border-radius:11px;border:1px solid #baa981;box-shadow:0 20px 55px #040d0a65,inset 0 0 0 5px #d6c9a8;overflow:hidden}
+.personal-card-front{background:#eee9d9;color:#223d32}
+.personal-card-reverse{transform:rotateY(180deg);background:#e7e2d0;color:#253d34}
+.personal-card-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.66rem;letter-spacing:.11em;font-weight:800;line-height:1.5;text-align:right}
+.personal-card-top small{font-size:.53rem;color:#74816b}
+.personal-crest{display:grid;place-items:center;clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%);background:#304c3d;color:#f2e9d1;width:44px;height:51px;font-weight:900;letter-spacing:-.07em;font-size:1.15rem}
+.personal-card-graphic{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:163px;margin:.9rem 0;background:repeating-linear-gradient(130deg,#325442 0 25px,#3b604a 25px 48px);border:1px solid #5f7964;color:#f2eddd;overflow:hidden}
+.personal-card-graphic:before{content:"";position:absolute;width:155px;height:155px;border:1px solid #e0d7aa85;border-radius:50%;left:50%;top:48%;transform:translate(-50%,-50%)}
+.personal-card-graphic:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid #e0d7aa85}
+.personal-card-monogram{z-index:1;font-size:5.7rem;font-weight:850;line-height:1;letter-spacing:-.13em;padding-right:.13em;text-shadow:0 3px 0 #2b4033}
+.personal-card-graphic>span{z-index:1;font-size:.57rem;letter-spacing:.19em;background:#2b4637;padding:.28rem .4rem;display:flex;align-items:center;gap:.45rem}
+.personal-card-graphic i{width:15px;height:1px;background:#ecdfba}
+.personal-card-name{font-size:2.15rem;line-height:.95;letter-spacing:-.075em;font-weight:900;display:flex;flex-direction:column}
+.personal-card-position{font-size:.62rem;letter-spacing:.1em;font-weight:800;color:#657a64;margin:.55rem 0}
+.personal-card-facts{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;border-top:1px solid #c7c1ac;padding-top:.65rem;margin-top:.45rem}
+.personal-card-facts>div{display:flex;flex-direction:column}
+.personal-card-facts small{font-weight:750;font-size:.58rem;color:#788470;letter-spacing:.12em}
+.personal-card-facts strong{font-size:.86rem}
+.personal-card-flip{display:flex;align-items:center;justify-content:center;gap:.55rem;width:100%;margin-top:auto;background:#304c3d;color:#fbf8e8;padding:.75rem;border-radius:3px;font-size:.78rem;font-weight:700;cursor:pointer}
+.personal-card-flip:hover{background:#46694f}
+.personal-card-reverse h3{font-size:2.7rem;letter-spacing:-.07em;font-weight:850;margin-top:1.2rem;line-height:1}
+.personal-card-reverse>p{font-size:.9rem;color:#657563;margin:.6rem 0 1.1rem}
+.personal-card-links{display:grid;gap:.55rem;margin-bottom:1.25rem}
+.personal-card-links a{display:grid;grid-template-columns:24px 1fr 18px;gap:.7rem;align-items:center;padding:.78rem .8rem;border:1px solid #a6ac94;background:#f4f0e2;border-radius:3px;font-weight:700;font-size:.87rem}
+.personal-card-links a:hover{background:#dce3ce}
+.personal-card-flip:focus-visible,.personal-card-links a:focus-visible{outline:3px solid #987942;outline-offset:3px}
+body:has(.football-home)>footer{background:#13242b!important;color:#b9c6b9;border-color:#ffffff20}
+body:has(.football-home)>footer span,body:has(.football-home)>footer a{color:#b9c6b9!important}
+@media(max-width:720px){
+ .football-index-grid article{border-right:0;border-bottom:1px solid #ffffff20;padding:1.2rem 0}.football-index-grid article:last-child{border-bottom:0}
+ .personal-player-section{grid-template-columns:1fr;padding:3.5rem 0 4.5rem;gap:2.25rem}.personal-card-object{transform:none}
+ .football-seasons{padding:3.5rem 0}.football-index{padding-top:3.5rem}.personal-card-scene{max-width:330px}
+}
+@media(prefers-reduced-motion:reduce){.personal-card-object{transition:none;transform:none}.personal-card-object.is-flipped{transform:rotateY(180deg)}}
+
+/* Formation groups: tactical organization rather than eleven disconnected topics. */
+.formation-groups{position:absolute;inset:0;z-index:2;pointer-events:none}
+.formation-group{position:absolute;left:clamp(1rem,5vw,5.5rem);transform:translateY(-50%);display:flex;flex-direction:column;gap:.24rem;width:clamp(140px,15vw,235px);border-left:3px solid #dfe6b9;padding:.38rem .7rem;background:linear-gradient(90deg,#1c3a31bd,transparent);color:#fff8ed;text-shadow:0 1px 4px #1c342a;transition:opacity .2s}
+.formation-group-role{font-size:.64rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#d5e2c8}
+.formation-group strong{font-size:clamp(.9rem,1.25vw,1.25rem);font-weight:750;line-height:1.15;}
+.formation-group-rule{height:1px;width:75%;background:linear-gradient(90deg,#dfebd5a8,transparent);margin-top:.25rem}
+.formation-legend{display:none}
+.formation-list-group{display:flex;flex-direction:column;gap:.35rem;grid-column:1/-1}
+.formation-list-group>strong{font-size:.65rem;color:#e7dabe;text-transform:uppercase;letter-spacing:.12em;padding:.25rem .4rem}
+.formation-list-group>div{display:grid;grid-template-columns:1fr 1fr;gap:.3rem}
+.football-position-list{max-height:calc(100% - 7rem);overflow-y:auto}
+.football-stage-vignette{background:linear-gradient(180deg,#18332d55,transparent 24%,transparent 76%,#112820ae),radial-gradient(ellipse at center,transparent 37%,#152e2433 100%)}
+.football-tunnel-heading .football-kicker{color:#fff6d9;text-shadow:0 1px 8px #142e23;}
+.football-tunnel-heading h1{text-shadow:0 3px 20px #10291c95}
+.football-seasons{background:linear-gradient(160deg,#20353a,#1b2e31 75%)}
+.football-index{background:#20353a}
+.football-nav{background:#1e3438}
+.football-kicker{color:#e6d4a7}
+.football-main-card,.season-flashcard{background:#fffcf2;box-shadow:0 14px 38px #11291c65,inset 0 0 0 5px #e9e3ce}
+.football-main-card .football-card-body h2,.season-flashcard h3{color:#203e32}
+.football-side-card,.season-side-card{background:#3e634a;border-color:#98b297}
+.football-cta{background:#f0e5c7;border-color:#f0e5c7}
+.personal-player-section{grid-template-columns:minmax(0,1fr) minmax(300px,480px);gap:clamp(2rem,6vw,5rem);}
+.personal-card-scene{max-width:440px}
+.personal-card-object{min-height:570px}
+.personal-card-face{padding:1.45rem}
+.personal-card-portrait{min-height:238px;background:#416345}
+.personal-card-portrait img{object-fit:cover;object-position:center 35%;}
+.personal-card-portrait:before,.personal-card-portrait:after{display:none}
+.personal-card-portrait>span{position:absolute;bottom:.65rem;left:50%;transform:translateX(-50%);z-index:2}
+.personal-card-name{font-size:2.55rem}
+.personal-card-facts{padding-top:.85rem}
+.personal-card-flip{padding:.92rem}
+.personal-card-reverse h3{margin-top:1.6rem;font-size:3.1rem}
+.personal-card-links{gap:.8rem;margin-top:.5rem}
+.personal-card-links a{padding:1rem .9rem}
+@media(max-width:950px){
+ .formation-groups{display:none}.formation-legend{display:flex;position:absolute;z-index:2;top:clamp(6.25rem,14vh,9rem);left:50%;transform:translateX(-50%);width:max-content;max-width:92%;flex-wrap:wrap;justify-content:center;gap:.32rem .7rem;font-size:.65rem;font-weight:650;color:#fff9e6;text-shadow:0 1px 5px #20342c}
+}
+@media(max-width:720px){
+ .formation-legend{top:8.1rem;gap:.25rem .45rem;font-size:.58rem}.personal-player-section{grid-template-columns:1fr;gap:2.25rem}
+ .personal-card-scene{max-width:360px}.personal-card-object{min-height:515px}
+ .personal-card-face{padding:1.05rem}.personal-card-portrait{min-height:210px}
+ .personal-card-name{font-size:2.2rem}.personal-card-reverse h3{font-size:2.7rem}.personal-card-links a{padding:.83rem .75rem}
+}
+.personal-card-portrait img{transform:scale(1.18);transform-origin:50% 35%}
+.football-marker b{max-width:clamp(62px,10vw,115px);overflow:hidden;text-overflow:ellipsis}
+
+/* Original portfolio type system: Instrument Serif display, Geist UI. */
+.football-home,.football-experience,.football-seasons{font-family:var(--font-sans),Arial,sans-serif}
+.football-tunnel-heading h1,.football-formation-heading h1,.football-season-top h2,.football-index-heading h2,.personal-player-copy h2,.football-card-body h2,.season-flashcard h3,.personal-card-name,.personal-card-reverse h3{font-family:var(--font-display),Georgia,serif;font-weight:400;letter-spacing:-.025em}
+.football-tunnel-heading h1{font-size:clamp(4.3rem,9vw,8.5rem);line-height:.77}
+.football-tagline{font-family:var(--font-display),Georgia,serif;font-size:clamp(1.25rem,2.25vw,1.8rem);font-style:italic}
+.football-formation-heading h1{font-size:clamp(2.65rem,5.4vw,4.5rem);line-height:.95;margin:.32rem 0 .5rem}
+.football-season-top h2,.football-index-heading h2{font-size:clamp(3.15rem,6vw,5rem);line-height:.96}
+.personal-player-copy h2{font-size:clamp(3.7rem,6.4vw,6rem);line-height:.9}
+.personal-card-name{font-size:3rem;line-height:.85}
+.personal-card-reverse h3{font-size:3.6rem}
+.football-card-body h2{font-size:clamp(2.65rem,4.5vw,3.4rem)}
+.season-flashcard h3{font-size:clamp(2rem,4vw,3.1rem)}
+.football-group-marker{gap:.3rem}
+.football-group-marker>span{width:47px;height:47px;border-radius:50%;background:#fff6df;border:2px solid #34523b;box-shadow:0 8px 25px #152d1e72;position:relative;display:grid;place-items:center}
+.football-group-marker>span i{position:absolute;right:-5px;top:-5px;font-style:normal;display:grid;place-items:center;width:20px;height:20px;color:#f9f4dc;background:#366341;border:1px solid #f5e7b8;border-radius:50%;font-size:.65rem}
+.football-group-marker>b{display:flex;align-items:center;gap:.4rem;max-width:200px;padding:.35rem .65rem;font-size:.78rem;background:#274433;border-color:#e0e7ba}
+.formation-group{pointer-events:auto;cursor:pointer;text-align:left}
+.formation-group small{font-size:.68rem;color:#e9e8cf;display:flex;align-items:center;gap:.4rem;font-weight:500}
+.formation-group:hover,.formation-group.is-expanded{border-left-color:#f9e6a0;background:linear-gradient(90deg,#264c35e5,transparent)}
+.formation-legend button{padding:.2rem .4rem;border:1px solid #f1e7c26b;background:#284b3d9c;border-radius:4px;color:#fff7de;cursor:pointer}
+.formation-legend button[aria-expanded=true]{background:#fff1ca;color:#294335}
+.personal-card-portrait{min-height:262px;background:radial-gradient(ellipse at 50% 50%,#80a173 0%,#426856 55%,#315a4c 100%);overflow:hidden}
+.personal-card-portrait img{transform:none;object-fit:contain;object-position:center bottom;filter:drop-shadow(0px 7px 7px #12351e75);padding-top:.5rem}
+.personal-card-portrait>span{bottom:.6rem;color:#f3ecd4}
+.personal-card-object{min-height:590px}
+.personal-card-flip{margin-top:auto}
+@media(max-width:720px){.football-tunnel-heading h1{font-size:clamp(3.8rem,15vw,6rem)}.football-formation-heading h1{font-size:2.7rem}.football-formation-heading>p:last-child{font-size:.74rem}.formation-legend{top:8.4rem}.football-group-marker>span{width:33px;height:33px}.football-group-marker>span svg{width:15px;height:15px}.football-group-marker>span i{width:16px;height:16px;font-size:.55rem}.football-group-marker>b{font-size:.59rem;padding:.2rem .35rem}.personal-card-object{min-height:540px}.personal-card-portrait{min-height:235px}.personal-card-name{font-size:2.65rem}}
+
+/* Final match-day refinements: reversible formation, depth on collectibles, squad record. */
+.football-lineup-actions{position:absolute;z-index:5;right:1.5rem;top:1.7rem;display:flex;align-items:center;gap:.5rem}
+.football-lineup-actions .football-list-toggle{position:static}
+.football-reset-lineup{display:flex;align-items:center;gap:.4rem;background:#f2e9cf;color:#234233;font-weight:700;border:1px solid #f2e9cf;border-radius:3px;padding:.55rem .73rem;font-size:.78rem;cursor:pointer}
+.football-reset-lineup:hover{background:#fff9e6}
+.football-reset-lineup:disabled{opacity:.45;cursor:default}
+.football-reset-lineup:focus-visible{outline:3px solid #e8e5b5;outline-offset:3px}
+.football-deck-shadow{position:absolute;z-index:0;bottom:1%;width:56%;height:11%;border-radius:50%;background:radial-gradient(ellipse,rgba(4,15,10,.7),transparent 72%);filter:blur(12px);pointer-events:none;transform:rotateX(15deg)}
+.football-floating-card{position:relative;z-index:3;width:min(368px,74vw);max-height:100%;transform-style:preserve-3d;perspective:1000px;}
+.football-floating-card .football-main-card{width:100%;min-height:370px;max-height:100%;overflow:auto;position:relative;border-radius:11px;border:1px solid #e5d7b0;background:linear-gradient(140deg,#fffdf6 0%,#f9f5e7 60%,#efe8d3 100%);box-shadow:0 2px 0 #b5a776,0 5px 0 #8f896a,0 8px 0 #4b5840,0 18px 30px #102a1e88,0 46px 70px #0c211e74,inset 0 0 0 5px #ebe3c9;animation:football-float 4.5s ease-in-out infinite}
+.football-floating-card .football-card-overline{background:#e9e4d4a0;border-bottom-color:#c6c0a6}
+.football-floating-card .football-card-body{padding:1.8rem 1.4rem 1.35rem}
+.football-floating-card .football-card-watermark{right:0;top:1.8rem;color:#304e3810}
+.football-card-deck .football-side-card{border:1px solid #aec2a4;box-shadow:0 10px 0 #28483544,0 20px 35px #10251988;border-radius:9px;opacity:.72;top:21%;height:255px;background:linear-gradient(145deg,#45694d,#2c4937)}
+.football-card-deck .football-side-card.is-left{transform:rotateY(29deg) rotateZ(-4deg) translateZ(-105px) translateY(9px) scale(.94)}
+.football-card-deck .football-side-card.is-right{transform:rotateY(-29deg) rotateZ(4deg) translateZ(-105px) translateY(9px) scale(.94)}
+.football-card-deck .football-side-card:hover{opacity:1}
+.season-flashcard{box-shadow:0 3px 0 #b5aa87,0 6px 0 #7a8167,0 10px 0 #495d48,0 24px 52px #102a2073,inset 0 0 0 5px #e9e3ce;animation:football-float 5.5s ease-in-out infinite}
+.season-side-card{box-shadow:0 7px 0 #283e31,0 20px 32px #142a20a0}
+@keyframes football-float{0%,100%{translate:0 -3px}50%{translate:0 -10px}}
+.career-record-title{display:flex;justify-content:space-between;gap:2rem;align-items:flex-end;margin-bottom:2.1rem}
+.career-record-title>div:first-child p:last-child{color:#c4d0c6;line-height:1.5;font-size:1.02rem;margin-top:.75rem}
+.career-record-header{display:flex;align-items:center;gap:1.5rem;flex-shrink:0;padding:1rem 1.15rem;border:1px solid #ffffff28;background:#263e40;border-radius:6px}
+.career-record-header>div{display:flex;align-items:center;gap:.7rem}
+.career-record-crest{background:#e9d9b5;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);display:grid;place-items:center;width:39px;height:43px;color:#244c3d;font-size:1rem;font-weight:850}
+.career-record-header strong{display:block;font-size:1rem;color:#f8f1dd}
+.career-record-header small{font-size:.55rem;font-weight:700;color:#d8cba9;letter-spacing:.16em}
+.career-record-formation{display:flex;align-items:center;gap:.4rem;font-weight:700;color:#f4e8c9;font-size:.8rem;border-left:1px solid #ffffff2b;padding-left:1rem}
+.career-record-board{border:1px solid #ffffff30;background:#1e3336;border-radius:10px;overflow:hidden;box-shadow:0 18px 42px #0c221e33}
+.career-record-board-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:1.05rem 1.35rem;background:#355546;border-bottom:1px solid #acbd8d55;color:#f4edda}
+.career-record-board-top>span:first-child{font-weight:750;font-size:1.15rem;letter-spacing:-.02em}.career-record-board-top small{font-size:.72rem;font-weight:500;color:#d9dece}
+.career-record-board-top>span:last-child{font-size:.62rem;font-weight:700;letter-spacing:.14em;color:#e0d5b4}
+.career-record-cols,.career-record-row{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(120px,21%) 54px;align-items:center;gap:1.25rem;padding:0 1.35rem}
+.career-record-cols{padding-block:.73rem;background:#243c3c;color:#c3cfc3;font-weight:700;letter-spacing:.13em;font-size:.62rem;border-bottom:1px solid #ffffff18}
+.career-record-cols span:last-child{text-align:center}
+.career-record-group{scroll-margin-top:88px}
+.career-record-group>header{display:flex;align-items:center;justify-content:space-between;gap:.7rem;background:#2c493d;padding:.85rem 1.35rem;color:#e7e2c9;border-top:1px solid #ffffff18;border-bottom:1px solid #ffffff20}
+.career-record-group>header>div{display:flex;align-items:center;gap:.65rem}
+.career-record-group h3{font-size:1.12rem;font-weight:750}
+.career-record-group h3 span{font-size:.76rem;color:#b8c7b6;font-weight:500;margin-left:.4rem}
+.career-record-group>header>span{font-size:.67rem;color:#ced4bf;letter-spacing:.05em}
+.career-record-row{min-height:74px;border-bottom:1px solid #ffffff12;color:#f1f0e5}
+.career-record-row:hover{background:#2b43404d}
+.career-record-number{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#e8dbb5}
+.career-record-number>span{font-family:var(--font-mono),monospace;font-weight:700;font-size:1.15rem;line-height:1}
+.career-record-number small{font-size:.56rem;font-weight:750;letter-spacing:.08em;color:#a8bbad}
+.career-record-name{padding:1rem 0;display:flex;flex-direction:column;gap:.28rem;min-width:0}
+.career-record-name>strong{font-size:.97rem;font-weight:700;letter-spacing:-.015em}
+.career-record-name>small{font-size:.77rem;color:#b4c4b8;line-height:1.4}
+.career-record-status{display:flex;justify-content:flex-start}
+.career-record-pill{font-size:.66rem;border:1px solid #91a18a65;color:#dedfcf;background:#455c4355;border-radius:4px;padding:.3rem .48rem;text-align:center;line-height:1.25}
+.career-record-link{justify-self:center;width:40px;height:38px;display:grid;place-items:center;position:relative;color:#e9dec0;border:1px solid #8caa8e80;border-radius:5px;transition:background .15s,color .15s}
+.career-record-link:hover{background:#f1eccf;color:#2b4635}
+.career-record-external{position:absolute;right:1px;top:1px;opacity:.7}
+.career-record-link-placeholder{justify-self:center;color:#92a49b;font-size:.8rem}
+.career-record-more{display:flex;gap:.4rem;align-items:center;justify-content:flex-end;font-weight:650;color:#e2d2ac;padding:.75rem 1.35rem;font-size:.78rem}
+.career-record-more>a{display:flex;align-items:center;gap:.4rem}
+.career-record-more:hover{color:#fff8dc}
+.career-record-skills{scroll-margin-top:100px;align-items:start}
+.career-record-skills>.career-record-number,.career-record-skills>.career-record-status,.career-record-skills>.career-record-link-placeholder{padding-top:1.15rem}
+.career-record-skill-tags{display:flex;flex-wrap:wrap;gap:.32rem;margin-top:.4rem}
+.career-record-skill-tags>span{border:1px solid #ffffff20;border-radius:4px;background:#ffffff08;color:#dce5d8;font-size:.66rem;padding:.19rem .4rem}
+.career-record-board-footer{display:flex;justify-content:space-between;gap:1rem;background:#253f3b;color:#b9c9b9;font-size:.63rem;border-top:1px solid #ffffff20;letter-spacing:.08em;padding:.85rem 1.35rem}
+.career-record-board-footer a{color:#e8d7b0;font-weight:650}
+@media(max-width:720px){
+ .football-lineup-actions{top:1rem;right:.75rem;gap:.35rem}
+ .football-reset-lineup{font-size:.63rem;padding:.46rem .38rem;gap:.25rem}
+ .football-lineup-actions .football-list-toggle{font-size:.63rem;padding:.46rem .4rem;}
+ .football-reset-lineup svg{width:12px}
+ .football-floating-card{width:min(330px,78vw)}
+ .football-floating-card .football-main-card{min-height:330px}
+ .football-floating-card .football-card-body{padding:1.35rem 1rem 1rem}
+ .football-card-deck .football-side-card{top:27%;height:185px;max-width:28%}
+ .career-record-title{align-items:flex-start;flex-direction:column;gap:1rem}
+ .career-record-header{width:100%;justify-content:space-between;padding:.75rem .8rem}
+ .career-record-cols,.career-record-row{grid-template-columns:30px minmax(0,1fr) 70px 34px;gap:.53rem;padding-inline:.65rem}
+ .career-record-cols{font-size:.5rem;letter-spacing:.03em}
+ .career-record-board-top,.career-record-group>header,.career-record-more,.career-record-board-footer{padding-inline:.65rem}
+ .career-record-board-top>span:last-child{font-size:.49rem}
+ .career-record-board-top>span:first-child{font-size:.95rem}.career-record-board-top small{display:none}
+ .career-record-group h3{font-size:.93rem}.career-record-group h3 span{font-size:.61rem;margin-left:.2rem}
+ .career-record-group>header>span{font-size:.54rem}
+ .career-record-name>strong{font-size:.8rem}
+ .career-record-name>small{font-size:.66rem}
+ .career-record-number>span{font-size:.94rem}
+ .career-record-pill{font-size:.54rem;padding:.25rem .3rem}
+ .career-record-link{width:31px;height:33px}.career-record-link svg{width:16px}
+ .career-record-link .career-record-external{width:10px}
+ .career-record-board-footer{font-size:.52rem;letter-spacing:.04em}
+}
+@media(prefers-reduced-motion:reduce){.football-floating-card .football-main-card,.season-flashcard{animation:none}}
+
+/* Clean squad record; the kit numbers only belong on the interactive pitch. */
+.career-record-cols,.career-record-row{grid-template-columns:minmax(0,1fr) minmax(120px,21%) 54px;gap:1.5rem}
+.career-record-name{padding:1rem 0}
+.career-record-board-top>span:last-child{letter-spacing:.12em}
+.technical-skills{padding:5.5rem 0 4.7rem;border-bottom:1px solid #ffffff1d;scroll-margin-top:72px;}
+.technical-skills-heading h2{font-family:var(--font-display),Georgia,serif;font-size:clamp(3.4rem,6vw,5.2rem);font-weight:400;letter-spacing:-.03em;line-height:.98;margin:.52rem 0 1rem;color:#f4efdc}
+.technical-skills-heading>p:last-child{color:#c2d0c6;font-size:1rem;line-height:1.6;margin-bottom:1.65rem}
+.technical-skills-layout{display:grid;grid-template-columns:minmax(270px,.82fr) minmax(0,1.3fr);gap:2.4rem;align-items:stretch}
+.technical-skills-menu{display:flex;flex-direction:column;gap:1.3rem;}
+.technical-skill-categories{display:grid;gap:.55rem}
+.technical-skill-categories button{display:grid;grid-template-columns:22px 1fr 18px;align-items:center;gap:.8rem;border:1px solid #ffffff26;background:#213938;color:#e7e9d9;border-radius:5px;padding:.83rem .95rem;text-align:left;font-size:.88rem;font-weight:700;cursor:pointer;transition:background .22s,border-color .22s}
+.technical-skill-categories button>svg:last-child{opacity:.6}
+.technical-skill-categories button:hover{background:#375347;border-color:#96a687}
+.technical-skill-categories button.is-active{background:#f0e7d0;color:#2b4a37;border-color:#f6e7c4;box-shadow:0 8px 24px #10272142}
+.technical-skill-categories button:focus-visible,.technical-ball-controls button:focus-visible{outline:3px solid #e8d9a5;outline-offset:3px}
+.technical-skills-description{border-top:1px solid #ffffff2b;padding:.9rem 0 0;min-height:145px}
+.technical-skills-description h3{font-family:var(--font-display),Georgia,serif;font-weight:400;font-size:2.2rem;color:#f4eedb;letter-spacing:-.025em;margin:.45rem 0}
+.technical-skills-description>p{color:#becdc0;font-size:.86rem;line-height:1.5;margin:.55rem 0 1rem}
+.technical-skill-chips{display:flex;flex-wrap:wrap;gap:.38rem;}
+.technical-skill-chips span{background:#355044;color:#eeeadd;border:1px solid #8caa8b5c;border-radius:4px;font-size:.72rem;padding:.34rem .55rem}
+.technical-ball-panel{position:relative;overflow:hidden;border:1px solid #ffffff2a;border-radius:9px;background:radial-gradient(ellipse at 55% 44%,#597a58 0%,#375b43 42%,#243e35 78%);display:flex;flex-direction:column;min-height:450px;}
+.technical-ball-header{height:43px;padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;z-index:5;border-bottom:1px solid #ffffff24;font-size:.65rem;font-weight:700;letter-spacing:.15em;color:#f3e9cd}
+.technical-ball-scene{position:relative;isolation:isolate;min-height:340px;flex:1;touch-action:pan-y;cursor:grab}
+.technical-ball-scene:active{cursor:grabbing}
+.technical-ball-scene:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,#f1f0cf0b 0 1px,transparent 1px 44px),repeating-linear-gradient(0deg,#f1f0cf0b 0 1px,transparent 1px 44px);mask-image:radial-gradient(ellipse,#000 20%,transparent 85%)}
+.technical-ball-canvas,.technical-ball-labels{position:absolute;inset:0;pointer-events:none}
+.technical-ball-canvas{z-index:2}
+.technical-ball-labels{z-index:3}
+.technical-ball-labels span{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;white-space:nowrap;padding:.35rem .7rem;border:1px solid #e2d6a7a8;border-radius:5px;box-shadow:0 5px 15px #10241e60;background:#f7efd6;color:#2e4f3b;font-size:clamp(.65rem,1vw,.8rem);font-weight:750;transform-origin:center;}
+.technical-ball-shadow{position:absolute;left:30%;right:30%;bottom:7%;height:12%;border-radius:50%;background:radial-gradient(ellipse,#0b24158c,transparent 68%);filter:blur(8px)}
+.technical-ball-controls{display:flex;justify-content:space-between;align-items:center;gap:.7rem;border-top:1px solid #ffffff21;background:#213831a6;padding:.65rem .85rem;z-index:4}
+.technical-ball-controls>span{font-size:.57rem;letter-spacing:.13em;color:#d1d9c6;font-weight:650}
+.technical-ball-controls button{display:flex;align-items:center;gap:.35rem;color:#f1e8d0;font-size:.72rem;font-weight:700;border:1px solid #abbc995c;border-radius:4px;padding:.45rem .55rem;background:#2d4c38;cursor:pointer}
+.technical-ball-controls button:hover{background:#f2e5c4;color:#243d2f}
+.skills-ball-fallback{position:absolute;left:50%;top:50%;width:44%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff3d9,#c8cab1 55%,#577761 100%);box-shadow:10px 19px 42px #102e2180}
+@media(max-width:720px){
+ .career-record-cols,.career-record-row{grid-template-columns:minmax(0,1fr) 76px 34px;gap:.6rem}
+ .technical-skills{padding:3.7rem 0 3.2rem}
+ .technical-skills-layout{grid-template-columns:1fr;gap:1.3rem}
+ .technical-skill-categories{grid-template-columns:1fr 1fr;gap:.4rem}
+ .technical-skill-categories button{grid-template-columns:18px 1fr;gap:.45rem;padding:.68rem .55rem;font-size:.71rem}
+ .technical-skill-categories button>svg:last-child{display:none}
+ .technical-skills-menu{gap:.7rem}.technical-skills-description{min-height:115px}
+ .technical-ball-panel{min-height:370px}.technical-ball-scene{min-height:285px}
+ .technical-ball-controls>span{display:none}
+}
+
+/* Responsive polish: keep the entrance text legible and leave every control tappable. */
+.football-tunnel-heading{isolation:isolate}
+.football-tunnel-heading::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(850px,100%);height:min(600px,85%);transform:translate(-50%,-50%);pointer-events:none;background:radial-gradient(ellipse,#12251bd0 0%,#142c2080 34%,#142c2025 61%,transparent 75%)}
+.football-tunnel-heading .football-tagline{max-width:min(90%,640px);text-shadow:0 2px 12px #07170d}
+@media(max-width:950px){
+ .football-formation-heading{top:4.3rem}
+ .formation-legend{top:10.5rem;gap:.35rem .45rem}
+ .formation-legend button{font-size:.71rem;min-height:29px;padding:.28rem .5rem}
+ .football-formation-heading>p:last-child{font-size:.82rem}
+}
+@media(max-width:720px){
+ .football-tunnel-heading h1{font-size:clamp(4rem,18vw,6rem)}
+ .football-tunnel-heading::before{width:140%;height:76%;background:radial-gradient(ellipse,#102319c7 0%,#162c207c 43%,transparent 75%)}
+ .football-tunnel-heading .football-tagline{font-size:1.26rem;line-height:1.25;max-width:94%}
+ .football-formation-heading{top:4.2rem}
+ .football-formation-heading>p:last-child{font-size:.72rem;margin-top:.15rem}
+ .formation-legend{top:9.9rem;width:min(94%,370px);max-width:94%;gap:.32rem .38rem;display:grid;grid-template-columns:1fr 1fr}
+ .formation-legend button{min-height:26px;font-size:.59rem;padding:.2rem .26rem;line-height:1.2}
+ .formation-legend button:nth-last-child(1){white-space:nowrap}
+ .football-group-marker>b{font-size:.65rem;min-height:21px}
+ .football-marker{min-height:42px;justify-content:center}
+ .football-marker b{font-size:.59rem}
+ .football-seasons{padding:2.4rem 0 2.7rem}
+ .football-season-top{margin-bottom:.8rem;padding-bottom:.7rem!important;gap:.6rem}
+ .football-season-instruction{font-size:.87rem;line-height:1.4}
+ .football-season-tabs{margin:1.55rem 0 1.5rem}
+ .season-deck{min-height:320px;padding:.7rem 0 1rem}
+ .season-flashcard{min-height:300px;padding:1rem}
+ .season-flashcard h3{font-size:clamp(1.8rem,7vw,2.2rem);margin:.45rem 0}
+ .season-card-summary{font-size:.9rem;line-height:1.42;margin:.6rem 0}
+ .season-controls{margin-top:.65rem}
+ .technical-skills{padding:2.75rem 0 3rem}
+ .technical-skills-heading h2{font-size:clamp(3rem,10vw,4rem);margin:.45rem 0 .7rem}
+ .technical-skills-heading>p:last-child{font-size:.91rem;line-height:1.45;margin-bottom:1.15rem}
+ .technical-skills-menu{display:contents}
+ .technical-skill-categories{order:1}
+ .technical-ball-panel{order:2;min-height:350px}
+ .technical-ball-scene{min-height:250px}
+ .technical-skills-description{order:3;min-height:0;padding-top:.7rem}
+ .technical-skills-layout{gap:.85rem}
+ .personal-card-object{min-height:565px}
+ .personal-card-portrait{min-height:230px}
+ .personal-card-front .personal-card-flip{margin-top:.75rem}
+}
+@media(max-width:390px){
+ .football-nav .site-shell{gap:.35rem;padding-inline:.68rem}
+ .football-nav .site-shell>nav{gap:.55rem;font-size:.75rem}
+ .football-formation-heading h1{font-size:2.55rem}
+ .football-lineup-actions{right:.5rem;gap:.3rem}
+ .football-back{left:.5rem}.football-lineup-actions .football-list-toggle{padding:.45rem .3rem}
+ .football-reset-lineup{padding:.45rem .3rem;font-size:.59rem}
+}
+@media(max-height:560px) and (orientation:landscape){
+ .football-experience .football-stage{min-height:0;height:calc(100svh - var(--football-header))}
+ .football-experience{min-height:0;height:calc(100svh + 65vh)}
+ .football-tunnel-heading{gap:.5rem;padding:.5rem}
+ .football-tunnel-heading h1{font-size:clamp(2.8rem,8vh,4.5rem);line-height:.85}
+ .football-tunnel-heading .football-tagline{font-size:1.05rem}
+ .football-tunnel-heading .football-cta{padding:.5rem .75rem}
+ .football-scroll-cue{display:none}
+ .football-back,.football-lineup-actions{top:.55rem}
+ .football-formation-heading{top:.45rem}
+ .football-formation-heading h1{font-size:2rem}
+ .football-formation-heading>p:last-child{display:none}
+ .formation-legend{top:3.4rem;width:auto;display:flex;max-width:90%}
+ .football-profile-layer{padding:1rem 3rem 1rem;gap:.4rem}
+ .football-card-deck{height:calc(100% - 34px)}
+ .football-card-deck .football-floating-card .football-main-card{min-height:0;max-height:100%;overflow:auto}
+ .football-floating-card .football-card-body{gap:.3rem;padding:.65rem}
+ .football-floating-card .football-card-body h2{font-size:1.85rem}
+ .football-floating-card .football-card-overline{padding:.45rem .6rem}
+ .football-floating-card .football-card-body p{font-size:.74rem;line-height:1.3}
+ .football-carousel-controls button{width:35px;height:35px}
+}
+@media(min-width:721px) and (max-width:1150px){
+ .football-group-marker>span{width:38px;height:38px}
+ .football-group-marker>span svg{width:18px;height:18px}
+ .football-group-marker>span i{width:17px;height:17px;font-size:.58rem}
+ .football-group-marker>b{padding:.28rem .5rem;font-size:.72rem;gap:.3rem}
+ .formation-group{gap:.16rem;padding:.3rem .55rem}
+ .formation-group small{font-size:.61rem}
+}
+
+/* WebKit can composite transformed descendants through the opposite card face.
+   Hide that entire face at the midpoint, rather than relying on backface alone. */
+.personal-card-face{visibility:visible;transition:visibility 0s linear .375s;-webkit-backface-visibility:hidden;backface-visibility:hidden;}
+.personal-card-face[aria-hidden="true"]{visibility:hidden;pointer-events:none}
+.personal-card-face *{-webkit-backface-visibility:hidden;backface-visibility:hidden;}
+.personal-card-front{transform:rotateY(0deg) translateZ(.75px)}
+.personal-card-reverse{transform:rotateY(180deg) translateZ(.75px)}
+@media(prefers-reduced-motion:reduce){.personal-card-face{transition:none}}
+
+/* A football play through the career lineup: sculpted players, passes, final goal. */
+.football-tunnel-heading{padding-top:3.6rem}
+.football-group-marker{min-height:47px;padding-top:21px;transform:translate(-50%,-50%)}
+.football-group-marker>b{display:flex;align-items:center;gap:.36rem;white-space:nowrap;padding:.36rem .58rem;max-width:none}
+.football-group-marker>b em{font-style:normal;background:#e8d7a8;color:#294634;border-radius:50%;width:17px;height:17px;display:grid;place-items:center;font-size:.61rem;font-weight:850;flex-shrink:0}
+.football-player-marker{display:flex;flex-direction:row;gap:0;min-height:43px;padding-top:17px;justify-content:center;transform:translate(-50%,-50%)}
+.football-player-marker span{width:21px;height:22px;border-radius:3px 0 0 3px;border:1px solid #e8dfb2;background:#e8dfb2;color:#2c5038;font-size:.65rem;box-shadow:none}
+.football-player-marker b{border-radius:0 3px 3px 0;padding:.16rem .36rem;height:22px;line-height:1.15;display:flex;align-items:center;background:#294638;border:1px solid #e7d8ac65;border-left:none;max-width:none}
+.football-player-marker:hover span,.football-player-marker:hover b{background:#f1e5bd;color:#203a2b}
+.football-start-play{position:absolute;z-index:5;bottom:3.6rem;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.6rem;padding:.68rem 1rem;color:#263e30;background:#f1e4c0;border:1px solid #fff0cb;border-radius:4px;box-shadow:0 6px 24px #12281b6f;font-weight:750;font-size:.82rem;cursor:pointer;white-space:nowrap}
+.football-start-play small{font-family:var(--font-mono),monospace;font-size:.65rem;color:#5b745b;border-left:1px solid #87947766;padding-left:.45rem}
+.football-start-play:hover{background:#fff4d3}
+.football-pass-notice{position:absolute;z-index:7;bottom:4.25rem;left:50%;translate:-50% 0;display:flex;flex-direction:column;align-items:center;gap:.35rem;min-width:260px;max-width:min(92%,460px);background:#233e35ec;border:1px solid #d0c49e91;color:#fbf6e6;padding:.8rem 1.15rem;box-shadow:0 12px 30px #1a35267d;border-radius:6px;pointer-events:none;text-align:center}
+.football-pass-notice small{font-size:.65rem;letter-spacing:.14em;font-weight:750;color:#e4d4a7}
+.football-pass-notice strong{font-family:var(--font-display),Georgia,serif;font-weight:400;font-size:1.6rem;line-height:1.1}
+.football-pass-notice strong span{font-family:var(--font-sans),sans-serif;font-size:1rem}
+.football-pass-notice p{font-size:.72rem;color:#c9d6c4;}
+.football-pass-hint{font-size:.68rem;letter-spacing:.04em;font-weight:650;color:#e8e3cd;text-align:center;position:relative;z-index:5;margin-top:-.45rem}
+.football-goal-card{display:flex;flex-direction:column;align-items:center;gap:1rem;text-align:center;max-width:min(440px,90vw);padding:2.2rem;background:#f3eedf;color:#284a36;border:1px solid #d8c9a4;border-radius:12px;box-shadow:0 6px 0 #a39674,0 20px 55px #0e261b90;overflow:hidden}
+.football-goal-card>svg{color:#6e8757}
+.football-goal-card .football-kicker{color:#728568}
+.football-goal-card h2{font-family:var(--font-display),Georgia,serif;font-size:clamp(4.5rem,9vw,7rem);font-weight:400;line-height:.8;letter-spacing:-.035em}
+.football-goal-card p:not(.football-kicker){color:#536751;line-height:1.5}
+.football-goal-card>.football-cta{background:#304c3a;color:#f6eed4!important;width:100%;border-color:#304c3a}
+.football-goal-replay,.football-goal-exit{display:flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:700;color:#38563d;cursor:pointer}
+.football-goal-exit{font-size:.7rem;text-decoration:underline;color:#607462}
+@media(max-width:950px){.football-start-play{bottom:3.1rem}}
+@media(max-width:720px){
+ .football-tunnel-heading{padding-top:2.5rem}
+ .football-group-marker{min-height:37px;padding-top:14px}
+ .football-group-marker>b{font-size:.62rem;gap:.25rem;padding:.21rem .35rem}
+ .football-group-marker>b em{width:14px;height:14px;font-size:.53rem}
+ .football-player-marker{padding-top:13px;min-height:39px}
+ .football-player-marker span{width:15px;height:17px;font-size:.49rem}
+ .football-player-marker b{font-size:.53rem;line-height:1;height:17px;max-width:65px;padding:.15rem .19rem}
+ .football-start-play{padding:.53rem .7rem;bottom:3rem;font-size:.71rem}
+ .football-start-play small{font-size:.58rem}
+ .football-pass-notice{bottom:3.3rem;padding:.65rem .85rem;min-width:225px}
+ .football-pass-notice strong{font-size:1.4rem}
+ .football-pass-hint{font-size:.63rem}
+ .football-goal-card{padding:1.5rem;gap:.8rem}
+ .football-goal-card>.football-cta{white-space:normal;text-align:center}
+}
+@media(max-height:560px) and (orientation:landscape){.football-start-play{bottom:2.7rem;padding:.35rem .6rem;}.football-pass-notice{bottom:2.6rem;padding:.4rem .7rem}.football-pass-hint{display:none}.football-goal-card{padding:.85rem;gap:.5rem}.football-goal-card h2{font-size:3.5rem}.football-goal-card>svg{width:24px;height:24px}}
+
+/* Resume the exact player after exploring an in-page destination. */
+.football-resume-play{position:fixed;z-index:80;bottom:max(1.25rem,env(safe-area-inset-bottom));right:max(1.25rem,env(safe-area-inset-right));max-width:calc(100vw - 2rem)}
+.football-resume-play button{display:flex;align-items:center;justify-content:center;gap:.75rem;padding:.7rem .95rem;min-height:52px;background:#f4e8c7;color:#254533;border:1px solid #fff6db;border-radius:7px;box-shadow:0 7px 28px #10231e70;cursor:pointer;text-align:left}
+.football-resume-play button span{display:grid;gap:.16rem;line-height:1.15}
+.football-resume-play strong{font-weight:800;font-size:.86rem}
+.football-resume-play small{color:#536b55;font-size:.67rem;font-weight:650}
+.football-resume-play button:hover{background:#ffefd1}
+.football-resume-play button:focus-visible{outline:3px solid #acd5a8;outline-offset:3px}
+@media(max-width:720px){.football-resume-play{right:50%;transform:translateX(50%);bottom:max(.8rem,env(safe-area-inset-bottom));width:max-content;max-width:calc(100vw - 1.4rem)}.football-resume-play button{padding:.64rem .85rem}}
+/* Compact touch screens: give navigation controls full-size tap areas. */
+@media(pointer:coarse){.football-carousel-controls button,.season-controls button{min-width:44px;min-height:44px}.football-start-play,.football-profile-close{min-height:44px}.football-profile-close{min-width:44px}}
+@media(max-height:700px) and (max-width:720px) and (orientation:portrait){.football-profile-layer{padding:2.6rem .5rem 2.2rem;gap:.45rem}.football-card-deck{height:min(76%,420px)}.football-main-card{min-height:0;max-height:100%;overflow-y:auto}.football-floating-card .football-card-body{padding:1rem .85rem .8rem;gap:.45rem}.football-floating-card .football-card-body h2{font-size:2.25rem}.football-pass-hint{margin-top:0}.football-formation-heading{top:3.6rem}.formation-legend{top:9rem}}
